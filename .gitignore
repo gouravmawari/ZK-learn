@@ -1,0 +1,18 @@
+# circom build files
+*.r1cs
+*.sym
+*_js/
+
+# witness
+*.wtns
+
+# proof
+proof.json
+public.json
+
+# trusted setup
+*.ptau
+*.zkey
+
+# inputs
+input.json
