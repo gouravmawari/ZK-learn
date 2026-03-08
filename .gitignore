@@ -9,6 +9,8 @@
 # proof
 proof.json
 public.json
+proof_commit.json
+public_commit.json
 
 # trusted setup
 *.ptau
@@ -16,3 +18,9 @@ public.json
 
 # inputs
 input.json
+input1.json
+
+# verification keys
+verification_key.json
+node_modules/
+package-lock.json
